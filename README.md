@@ -32,6 +32,7 @@ __cuDNN library must be included in the CUDA library.__
 * Llama
   * openlm-research/open_llama_3b
   * meta-llama/Meta-Llama-3-8B-Instruct
+  * meta-llama/Meta-Llama-3.2-1B
 
 ## **Evaluated GPU Architectures**
   - sm70: Tesla V100-DGXS-32GB
